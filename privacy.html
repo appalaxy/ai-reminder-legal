@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Reminder – Privacy Policy</title>
+  <meta name="description" content="How the AI Reminder app handles your voice, your words and your reminders.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">Appalaxy · AI Reminder</div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 30 December 2026</p>
+  </header>
+  <div class="summary">
+    <strong>In short</strong>
+    <ul>
+      <li>Your reminders are saved on your phone. Our server does not keep them.</li>
+      <li>When you speak, your recording goes through our server to Google, which turns it into text. The text and your current reminders then go through our server to OpenAI, which works out the reminder. This happens only after you have agreed in the app.</li>
+      <li>Our server keeps no recordings, no words and no reminders. The one exception is what you choose to send us yourself: a report about a mistake, or an idea.</li>
+      <li>Google and OpenAI do not use what the app sends them to train or improve their products. They may keep it for a limited time to detect misuse: Google up to 55 days, OpenAI up to 30 days.</li>
+      <li>There is no sign-in. We do not ask for your name, email address or phone number.</li>
+      <li>There are no ads and no analytics, and we do not sell your information.</li>
+      <li>You can delete what our server has about you in the app: <em>Settings → Privacy → Delete my data</em>.</li>
+    </ul>
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>AI Reminder (the “app”, package <code>com.appalaxy.aireminder</code>) is published by <strong>Appalaxy</strong> (“we”, “us”). We decide how your information is used in the app and are responsible for it. This policy explains what information is involved when you use the app on Android and the choices you have. If you have any question, write to <a href="mailto:support@appalaxy.com">support@appalaxy.com</a>.</p>
+
+  <h2>2. When you speak or type a reminder</h2>
+  <p>The app uses artificial intelligence (AI) from two companies to understand you. Before the first time, the app shows you what is sent and to whom, and asks you to agree. Nothing is sent to them before that.</p>
+  <ul>
+    <li><strong>Your recording → Google.</strong> The microphone is on only while you are speaking to the app, for at most 30 seconds at a time. The recording goes through our server to Google’s Gemini API, which writes down your words. The app deletes the recording from your phone when your words are written down. If that fails, it keeps the recording so that you can try again, and deletes it at the latest before the next recording or when the app starts again.</li>
+    <li><strong>Your words and reminders → OpenAI.</strong> Your words, spoken or typed, go through our server to OpenAI’s API, which works out the reminder. So that it knows which reminder you mean and what “tomorrow” is, the app sends with them: your current reminders and any that ended within the last day (their names, dates and times), the day and time on your phone, the app’s language, your own <em>Usual times</em> if you changed them, and the questions and answers of the same conversation.</li>
+    <li><strong>If you type</strong> instead of speaking, there is no recording and nothing is sent to Google’s speech service. Your words and reminders still go to OpenAI.</li>
+  </ul>
+  <p>We do not send Google or OpenAI your name, your phone’s ID or any other identifier of ours. But your own words can say something about you or other people, for example about your health, your work or your family. Please say only what you are comfortable with being processed in this way.</p>
+  <p>Our server passes this information on and does not save it or write it into its logs.</p>
+
+  <h3>How long Google and OpenAI keep it</h3>
+  <p>We use the paid services of both companies and tell them not to store the requests for later use. To detect and prevent misuse, they may still keep them for a limited time:</p>
+  <ul>
+    <li><strong>Google</strong> may keep what is sent and its answers for 55 days, and does not use them to improve its products. See the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> and Google’s <a href="https://ai.google.dev/gemini-api/docs/usage-policies">usage policies</a>.</li>
+    <li><strong>OpenAI</strong> may keep what is sent and its answers for up to 30 days, or longer if the law requires it, and does not use them to train its models. See <a href="https://platform.openai.com/docs/guides/your-data">OpenAI’s data controls</a>.</li>
+  </ul>
+  <p>We cannot delete these copies early, because they are not marked with anything that shows us whose they are.</p>
+
+  <h2>3. What stays on your phone</h2>
+  <p>The app keeps these in its private storage on your phone:</p>
+  <ul>
+    <li>your reminders, a second copy of them in case the file is damaged, and a short record of what has rung or was missed;</li>
+    <li>your settings, such as theme, language, sounds and usual times;</li>
+    <li>a report or an idea that you began to write but have not sent;</li>
+    <li>the numbers of the reports you sent, so that <em>Delete my data</em> can find them.</li>
+  </ul>
+  <p>We never receive these, except as described in sections 2 and 5. They are deleted when you uninstall the app or clear its storage in Android’s settings. The app turns off Android’s cloud backup, so your reminders are not copied to your Google account.</p>
+  <ul>
+    <li><strong>Backup files.</strong> With <em>Settings → Backup</em> you can save your reminders to a file, in a place you choose. We do not receive it. The file is not encrypted, so anyone who can open it can read your reminders.</li>
+    <li><strong>Lock screen.</strong> When a reminder rings, its name can appear on your lock screen. You can change this for notifications in Android’s settings.</li>
+  </ul>
+
+  <h2>4. What our server keeps</h2>
+  <p>Our server runs on Google’s Firebase and Google Cloud, in the United States (Iowa). It needs a little information to count requests, recognise a paid plan and protect the service against misuse:</p>
+  <ul>
+    <li><strong>A hidden ID.</strong> When the app first contacts our server, it gets a random ID. With it we keep the number of requests, recordings and messages used, until when a plan is paid, a scrambled purchase number if you have a plan, and the day of the last use. It is deleted when you use <em>Delete my data</em>, or 24 months after the last use.</li>
+    <li><strong>A scrambled phone ID.</strong> The app sends an ID that Android gives to this app on your phone (<code>ANDROID_ID</code>). Our server scrambles it at once with a secret key and keeps only the scrambled form, with the number of free requests, recordings and messages used. It is not connected to your hidden ID. We keep it without an end date, also after <em>Delete my data</em>, because otherwise anyone could get new free requests again and again.</li>
+    <li><strong>The use of a plan.</strong> Under the scrambled purchase number we keep how many requests and recordings were used on the last day of use. It is deleted 24 months after the last use, also when you use <em>Delete my data</em>, so that the daily number cannot be reset.</li>
+    <li><strong>An open conversation.</strong> When you send a request, a short record of its state, without any words, is kept with your hidden ID. It is deleted by itself, normally within a day or two.</li>
+    <li><strong>Totals for each day</strong>, such as costs and errors. They say nothing about a person.</li>
+    <li><strong>Technical information.</strong> When your phone connects, Google’s systems handle your IP address, the time and technical details of the connection, and may keep them in logs for a limited time, usually no longer than a few weeks. We use such logs only for security and to find errors.</li>
+    <li><strong>A check that the app is genuine.</strong> Google Play Integrity and Firebase App Check confirm that a request comes from our real app on a real phone. For this, Google handles technical information about your phone and the app.</li>
+  </ul>
+
+  <h2>5. What you choose to send us</h2>
+  <ul>
+    <li><strong>Report a mistake.</strong> If the app misunderstood you, you can send us a report. It holds what you said, the AI’s questions and your answers, the AI’s answer, your note if you write one, the date, time and time zone, the language and the app and instructions versions. The app shows you all of it first and sends it only when you tap <em>Send</em>. It never holds your recording or your other reminders. Reports have no name or ID of yours on them. They are deleted by themselves after 90 days, or earlier with <em>Delete my data</em> on the phone that sent them, as long as the app was not reinstalled.</li>
+    <li><strong>Suggest a feature.</strong> An idea is kept with the app’s language and version and the day, without your name or any ID. We keep ideas until we no longer need them. Because nothing on them shows whose they are, <em>Delete my data</em> cannot remove them. Please do not write private details in an idea.</li>
+    <li><strong>Email.</strong> If you write to <a href="mailto:support@appalaxy.com">support@appalaxy.com</a>, we receive your email address and what you write. We use them only to answer you and improve the app, and delete them when they are no longer needed.</li>
+  </ul>
+
+  <h2>6. Crash reports</h2>
+  <p>If the app fails, <strong>Firebase Crashlytics</strong>, a service of Google, sends us a report: where in the app it failed, the phone model, the Android and app versions, technical details such as free memory, and a random installation number. We remove error messages from these reports so that they do not hold your words. Google keeps them for 90 days before it starts to delete them. We cannot tell whose they are, so <em>Delete my data</em> does not remove them.</p>
+  <p>Crash reports are on when you install the app. You can turn them off at any time in <em>Settings → Privacy → Send crash reports</em>. Separately, Google Play may give us crash and performance reports if you have allowed usage and diagnostics sharing on your phone.</p>
+
+  <h2>7. The paid plan</h2>
+  <p>If you buy a plan, Google Play handles your payment. We do not receive your card or bank details. We use <strong>RevenueCat</strong>, a service in the United States, to check whether a plan is paid. RevenueCat receives your hidden ID, your purchase history for the app (such as the product, dates, price and country) and technical details such as the app and Android versions and an approximate location, your country, taken from your IP address. See the <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Google Play also gives us order information, such as the order number, date, price and country, which we use for accounting, tax and refunds, and keep as long as the law requires.</p>
+  <p><em>Delete my data</em> also deletes your record at RevenueCat. It does not cancel your plan: please cancel it in Google Play.</p>
+
+  <h2>8. Permissions</h2>
+  <ul>
+    <li><strong>Microphone:</strong> to hear you when you tap to speak. You can refuse it and type instead.</li>
+    <li><strong>Notifications, alarms and reminders, full-screen alarms:</strong> to show and ring your reminders at the right time.</li>
+    <li><strong>Running without battery limits:</strong> if you allow it, so that your phone does not delay your reminders.</li>
+    <li><strong>Start with the phone, keep awake, vibrate, foreground service:</strong> so that reminders still ring after a restart and an alarm keeps ringing.</li>
+    <li><strong>Internet:</strong> to reach our server. Saved reminders ring without it.</li>
+  </ul>
+  <p>The app does not ask for your location, contacts, calendar, camera, photos or files.</p>
+
+  <h2>9. Why we may use this information</h2>
+  <p>Where the law asks for a legal basis, such as in the European Economic Area and the United Kingdom, these are ours:</p>
+  <ul>
+    <li><strong>your consent</strong>, for sending your recording, words and reminders to the AI services, and for the reports and ideas you send. You can stop at any time by not using speaking and typing any more; your saved reminders still ring. This does not change what was processed before;</li>
+    <li><strong>our agreement with you</strong> (the <a href="terms.html">Terms of Use</a>), for counting requests and providing a paid plan;</li>
+    <li><strong>our legitimate interests</strong>, for protecting the service against misuse, limiting its cost, and finding and repairing errors with crash reports;</li>
+    <li><strong>legal duties</strong>, for example for accounting and tax.</li>
+  </ul>
+  <p>The AI only suggests a reminder, and you check it before you save it. We make no automated decisions about you that have legal or similarly important effects, and we do not build profiles.</p>
+
+  <h2>10. Who receives information, and where</h2>
+  <p>We share information only with the companies named in this policy, so that they can provide their part of the service: Google (Gemini API, Firebase, Google Cloud, Google Play), OpenAI and RevenueCat. We may also share it if the law requires it, or to protect our rights or the safety of people. We do not sell or rent it, and we do not share it for advertising.</p>
+  <p>Our server and database are in the United States. Google, OpenAI and RevenueCat may also process information in other countries where they or their partners work. These countries may have other data protection laws than yours. Where the law requires it, we rely on safeguards such as the standard contractual clauses in these companies’ data protection terms.</p>
+
+  <h2>11. Your choices and rights</h2>
+  <ul>
+    <li><strong>Delete what our server has:</strong> <em>Settings → Privacy → Delete my data</em> deletes the record of your hidden ID, its sign-in, your open conversations, the reports the app remembers and your record at RevenueCat. Google may need up to 180 days to remove the sign-in from its backups. What stays, and why, is described in sections 4, 5 and 6.</li>
+    <li><strong>Delete your reminders:</strong> delete them in the app, clear the app’s storage or uninstall it. If you want our server’s record deleted too, use <em>Delete my data</em> before you uninstall.</li>
+    <li><strong>Turn off crash reports:</strong> <em>Settings → Privacy → Send crash reports</em>.</li>
+    <li><strong>Take your reminders with you:</strong> <em>Settings → Backup</em>.</li>
+  </ul>
+  <p>Depending on where you live, data protection laws, such as India’s Digital Personal Data Protection Act, 2023, the EU and UK General Data Protection Regulation, and the laws of some US states, may give you rights to access, correct, delete or receive your information, to object to or limit its use, to withdraw consent, and to complain to your data protection authority. Write to <a href="mailto:support@appalaxy.com">support@appalaxy.com</a> for any of these. Because the app has no sign-in and we do not know who you are, we often cannot find information about you from your name or email address. The controls in the app are the surest way.</p>
+
+  <h2>12. Children</h2>
+  <p>AI Reminder is for people aged 18 and over. The app uses Google’s Gemini API to turn speech into text, and Google’s terms do not allow it in apps for younger people. We do not knowingly collect information from anyone under 18. If you believe that someone under 18 has used the app, please contact us.</p>
+
+  <h2>13. Security</h2>
+  <p>Information travels between the app, our server and the companies named here over encrypted connections. Phones cannot read our database directly, and only we can open the reports and ideas. On your phone, Android protects the app’s private storage from other apps. So that alarms can ring after a restart, before you unlock your phone, your reminders are kept in the part of the storage that Android opens at start-up. No system is perfectly secure, so please do not put passwords or similar secrets in a reminder.</p>
+
+  <h2>14. This website</h2>
+  <p>This website is hosted on GitHub Pages, a service of GitHub, which may keep technical logs of visits, such as your IP address, under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. The website uses no cookies, analytics or ads of its own.</p>
+
+  <h2>15. Changes to this policy</h2>
+  <p>We may update this policy, for example when the app gains new features. The date at the top shows the latest version. If a change affects how information is handled, we will update this page before the change reaches the app, and ask for your consent again where the law requires it.</p>
+
+  <h2>16. Contact</h2>
+  <p>Appalaxy<br>Email: <a href="mailto:support@appalaxy.com">support@appalaxy.com</a></p>
+
+  <footer>
+    <a href="index.html">AI Reminder legal</a>
+    <a href="terms.html">Terms of Use</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -13,13 +13,13 @@
   <header>
     <div class="brand">Appalaxy · AI Reminder</div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 30 December 2026</p>
+    <p class="updated">Last updated: 31 December 2026</p>
   </header>
   <div class="summary">
     <strong>In short</strong>
     <ul>
       <li>Your reminders are saved on your phone. Our server does not keep them.</li>
-      <li>When you speak, your recording goes through our server to Google, which turns it into text. The text and your current reminders then go through our server to OpenAI, which works out the reminder. This happens only after you have agreed in the app.</li>
+      <li>When you speak, your recording goes through our server to Google, which turns it into text. You see the text first. When you tap <em>Send</em>, it goes with your current reminders through our server to OpenAI, which works out the reminder. None of this happens before you have agreed in the app.</li>
       <li>Our server keeps no recordings, no words and no reminders. The one exception is what you choose to send us yourself: a report about a mistake, or an idea.</li>
       <li>Google and OpenAI do not use what the app sends them to train or improve their products. They may keep it for a limited time to detect misuse: Google up to 55 days, OpenAI up to 30 days.</li>
       <li>There is no sign-in. We do not ask for your name, email address or phone number.</li>
@@ -34,11 +34,12 @@
   <h2>2. When you speak or type a reminder</h2>
   <p>The app uses artificial intelligence (AI) from two companies to understand you. Before you start, the app links to this policy and the Terms of Use, and you agree to them by tapping “Get started”. Nothing is sent to them before that.</p>
   <ul>
-    <li><strong>Your recording → Google.</strong> The microphone is on only while you are speaking to the app, for at most 30 seconds at a time. The recording goes through our server to Google’s Gemini API, which writes down your words. The app deletes the recording from your phone when your words are written down. If that fails, it keeps the recording so that you can try again, and deletes it at the latest before the next recording or when the app starts again.</li>
+    <li><strong>Your recording → Google.</strong> The microphone goes on only when you tap to speak or to continue. It goes off when you pause, finish or leave the app, and it never listens in the background. While it is on, the app finds out on your phone whether somebody is speaking. This does not recognise who is speaking or what is said. The recording is sent when you tap ✓ or <em>Done</em>, when you ask the app to write down an unfinished recording, or by itself when you have been silent for several seconds or the recording is full, at about 3 minutes. You can turn off sending after a silence in Settings. The app shortens long silences, and the recording then goes through our server to Google’s Gemini API, which writes down your words. The app deletes the recording from your phone when your words are written down.</li>
+    <li><strong>Unfinished recordings.</strong> If you pause, leave the app or are interrupted, or if your words cannot be written down, the recording stays in the app’s private storage on your phone, so that you can go on or try again. It is not sent unless you choose to finish it. The app deletes it about one hour after you last used it. This can happen later if you leave its page open, or if your phone is off or delays the app’s work. If you delete a recording yourself, you can undo this for a few seconds, and then it is gone.</li>
     <li><strong>Your words and reminders → OpenAI.</strong> Your words, spoken or typed, go through our server to OpenAI’s API, which works out the reminder. So that it knows which reminder you mean and what “tomorrow” is, the app sends with them: your current reminders and any that ended within the last day (their names, dates and times), the day and time on your phone, the app’s language, your own <em>Usual times</em> if you changed them, and the questions and answers of the same conversation.</li>
     <li><strong>If you type</strong> instead of speaking, there is no recording and nothing is sent to Google’s speech service. Your words and reminders still go to OpenAI.</li>
   </ul>
-  <p>We do not send Google or OpenAI your name, your phone’s ID or any other identifier of ours. But your own words can say something about you or other people, for example about your health, your work or your family. Please say only what you are comfortable with being processed in this way.</p>
+  <p>We do not send Google or OpenAI your name, your phone’s ID or any other identifier of ours. But your own words can say something about you or other people, for example about your health, your work or your family. A recording can also hold the voices of people near you. Please say only what you are comfortable with being processed in this way.</p>
   <p>Our server passes this information on and does not save it or write it into its logs.</p>
 
   <h3>How long Google and OpenAI keep it</h3>
@@ -55,6 +56,7 @@
     <li>your reminders, a second copy of them in case the file is damaged, and a short record of what has rung or was missed;</li>
     <li>your settings, such as theme, language, sounds and usual times;</li>
     <li>a report or an idea that you began to write but have not sent;</li>
+    <li>an unfinished recording and the words that belong to it, for about one hour (see section 2);</li>
     <li>the numbers of the reports you sent, so that <em>Delete my data</em> can find them.</li>
   </ul>
   <p>We never receive these, except as described in sections 2 and 5. They are deleted when you uninstall the app or clear its storage in Android’s settings. The app turns off Android’s cloud backup, so your reminders are not copied to your Google account.</p>
@@ -92,7 +94,7 @@
 
   <h2>8. Permissions</h2>
   <ul>
-    <li><strong>Microphone:</strong> to hear you when you tap to speak. You can refuse it and type instead.</li>
+    <li><strong>Microphone:</strong> to hear you when you tap to speak, and only while the app is open in front of you. You can refuse it and type instead.</li>
     <li><strong>Notifications, alarms and reminders, full-screen alarms:</strong> to show and ring your reminders at the right time.</li>
     <li><strong>Running without battery limits:</strong> if you allow it, so that your phone does not delay your reminders.</li>
     <li><strong>Start with the phone, keep awake, vibrate, foreground service:</strong> so that reminders still ring after a restart and an alarm keeps ringing.</li>
